@@ -1,0 +1,47 @@
+
+
+BHARATH KUMAR PADIRA
+bharathpadira18@gmail.com|+91-8978848205
+LinkedIn:  linkedin.com/in/bharathkumar-padira|GitHub:  github.com/bharath-3107
+summary
+Detail-oriented and driven Computer Science graduate with strong proficiency in Python and SQL. Experienced
+in writing efficient, scalable Python code and crafting optimized SQL queries for data retrieval, manipulation,
+and reporting.  Strong problem-solving mindset with a passion for building reliable, data-driven applications.
+Eager  to  contribute  to  a  collaborative  development  team  and  grow  as  a  software  engineer  in  a  challenging,
+real-world environment.
+Education
+Vaagdevi College of Engineering, Warangal2021 - 2025
+Bachelor of Technology in Computer Science Engineering (CSE)Grade:  8.67 CGPA
+Sri Chaitanya Junior College, Hyderabad2019 - 2021
+Intermediate (MPC)Percentage:  95.0%
+TS Model School, Mahabubabad2018 - 2019
+Secondary School of CertificateGrade:  9.0 CGPA
+Skills
+Technical Skills :Python, SQL
+Soft Skills :Problem-solving, Adaptability, Communication, Teamwork
+Projects
+Employee Performance Dashboard|GitHub Repo
+•Developed a real-time dashboard to track employee KPIs using SQL joins and Python data logic.
+•Designed normalized schema and implemented full CRUD withSQL.
+•Built an interactive UI in Streamlit; deployed via GitHub CI on Streamlit Cloud.
+Technologies used:Python, SQL, Streamlit, Pandas
+Smart Grid Optimization: Machine Learning-Based Energy Consumption Forecasting
+|Github Repo
+•Developed predictive models incorporating temporal, environmental, and grid data to improve forecasting
+accuracy over traditional statistical methods.
+•Applied regression and ensemble learning techniques to capture complex data patterns, enabling better
+load balancing and renewable energy integration.
+•Addressed data variability and contextual factors such as weather, holidays, and user behavior for scalable
+forecasting.
+•Supported  optimized  energy  generation,  load  balancing,  and  smart  building  energy  management  for
+sustainable operations.
+Technologies used:Python, Machine Learning, Regression Models, Ensemble Learning, Data Analysis
+Certifications
+•Python Programming– Nxtwave,November 2023|Certificate Link
+•SQL– Nxtwave,August 2024|Certificate Link
+
+Achievements
+•Active contributor to college tech clubs and hackathons, collaborating with peers on innovative project ideas.
+•Built and presented an Employee Performance Dashboard project,  demonstrating practical application of
+Python and SQL.
+•Solved over 150+ coding problems, strengthening problem-solving and logical thinking in Nxtwave academy.
